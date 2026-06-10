@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseBuddy",
+  "description": "An AI-powered expense tracker designed specifically for students to manage budgets, splitting bills, sub reminders, and savings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
