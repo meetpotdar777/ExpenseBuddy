@@ -1,4 +1,4 @@
-# ExpenseBuddy 🪙
+# Pocket Coins 🪙
 
 A modern, student-friendly expense tracker built with Jetpack Compose. Created by **Meet Potdar**.
 
